@@ -1,0 +1,4 @@
+date,time_utc,currency,impact,minutes_before,minutes_after
+2024-01-05,13:30,USD,high,30,30
+2024-01-11,10:00,GBP,high,30,30
+2024-01-25,13:15,EUR,high,30,30

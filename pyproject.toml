@@ -1,0 +1,25 @@
+[project]
+name = "dynamicatr-grid-analysis"
+version = "2.0.0"
+description = "Toolkit d'analyse pour DynamicATR Grid EA v2 — backtest, WFA, Monte Carlo."
+requires-python = ">=3.11"
+dependencies = [
+    "MetaTrader5>=5.0.45",
+    "pandas>=2.0.0",
+    "numpy>=1.24.0",
+    "matplotlib>=3.7.0",
+    "python-dateutil>=2.8.0",
+    "pytest>=7.0.0",
+]
+
+[project.optional-dependencies]
+fast = ["numba>=0.58.0"]
+parquet = ["pyarrow>=14.0.0"]
+all = ["numba>=0.58.0", "pyarrow>=14.0.0"]
+
+[project.scripts]
+grid-analysis = "analysis.main:main"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"

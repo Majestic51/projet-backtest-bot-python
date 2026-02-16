@@ -1,0 +1,7 @@
+{
+    "_comment": "Swap rates IC Markets MT5 (points par lot par nuit). Mettre a jour depuis MT5 > Specifications de la paire. Triple swap le mercredi.",
+    "_updated": "2025-01-01",
+    "EURGBP": {"long": -4.78, "short": 1.06},
+    "AUDNZD": {"long": -3.50, "short": -1.20},
+    "NZDCAD": {"long": -2.80, "short": -3.10}
+}
